@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LayerBeam — precisione in ogni strato.">
-  <title>LayerBeam — Precision in Every Layer</title>
+  <meta name="description" content="LayerBeam: stampa 3D e incisione laser su misura. Mandaci una foto o un’idea: valutazione gratuita, preventivo chiaro prima di iniziare.">
+  <title>LayerBeam — Stampa 3D e incisione laser su misura</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#232b36">
-  <meta property="og:title" content="LayerBeam — Precision in Every Layer">
-  <meta property="og:description" content="Precisione, strato dopo strato.">
+  <meta property="og:title" content="LayerBeam — La tua idea, resa reale">
+  <meta property="og:description" content="Prototipi, pezzi introvabili e oggetti personalizzati in stampa 3D e incisione laser. Valutazione gratuita su WhatsApp.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://layerbeam.github.io/">
   <meta property="og:image" content="https://layerbeam.github.io/apple-touch-icon.png">
@@ -187,6 +187,17 @@
       .machine img{aspect-ratio:16/11}
       .machine figcaption{padding:20px}
     }
+
+    .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:var(--muted);font-size:.92rem}
+    .trust span{display:inline-flex;align-items:center;gap:7px}
+    .trust i{color:var(--orange);font-style:normal;font-weight:800}
+    .faq{display:grid;gap:12px;margin-top:32px;max-width:820px}
+    .faq details{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+    .faq summary{cursor:pointer;font-weight:650;list-style:none}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";float:right;color:var(--orange);font-weight:800}
+    .faq details[open ] summary::after{content:"–"}
+    .faq p{color:var(--muted);line-height:1.65;margin:12px 0 0}
   </style>
 </head>
 <body>
@@ -205,23 +216,28 @@
     <div class="wrap nav">
       <a class="brand" href="#" aria-label="LayerBeam — home"><img src="logo.svg" alt="LayerBeam" width="392" height="96"></a>
       <nav class="links">
-        <a href="#tecnologia">Tecnologia</a>
-        <a href="#processo">Processo</a>
-        <a href="#contatti">Contatti</a>
+        <a href="#tecnologia">Cosa creiamo</a>
+        <a href="#processo">Come funziona</a>
+        <a href="#faq">Domande</a>
       </nav>
-      <a class="btn" href="#contatti">Inizia un progetto</a>
+      <a class="btn" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Valutazione gratuita</a>
     </div>
   </header>
 
   <main>
     <div class="wrap hero">
       <div>
-        <div class="eyebrow">Precision in every layer</div>
-        <h1>Precisione,<br>strato dopo <em>strato.</em></h1>
-        <p class="lead">LayerBeam unisce progettazione digitale e produzione di precisione per trasformare un’idea in un componente reale, pulito e affidabile.</p>
+        <div class="eyebrow">Stampa 3D · Incisione laser · Su misura</div>
+        <h1>La tua idea merita<br>di <em>esistere.</em></h1>
+        <p class="lead">Un prototipo da toccare con mano, un pezzo introvabile da sostituire, un regalo che nessun negozio vende: mandaci una foto, uno schizzo o un file. Ti diciamo subito se si può fare, quanto costa e in quanto tempo — <strong>prima</strong> che tu spenda un euro.</p>
         <div class="actions">
-          <a class="btn" href="#contatti">Richiedi una valutazione</a>
-          <a class="btn secondary" href="#tecnologia">Scopri come lavoriamo</a>
+          <a class="btn" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Raccontaci la tua idea</a>
+          <a class="btn secondary" href="#tecnologia">Guarda cosa creiamo</a>
+        </div>
+        <div class="trust">
+          <span><i>✓</i> Valutazione gratuita</span>
+          <span><i>✓</i> Preventivo prima di iniziare</span>
+          <span><i>✓</i> Nessun impegno</span>
         </div>
       </div>
       <div class="hero-card">
@@ -232,12 +248,12 @@
 
     <section id="tecnologia">
       <div class="wrap">
-        <h2>Tecnologia essenziale.<br>Risultato esatto.</h2>
-        <p class="sub">Una bozza da rifinire insieme: testi, servizi e immagini potranno essere sostituiti con i contenuti definitivi.</p>
+        <h2>Non compri una stampa.<br>Compri la certezza che <em style="font-style:normal;color:var(--orange)">funzioni.</em></h2>
+        <p class="sub">Chi ordina un oggetto su misura ha una sola paura: pagare e ricevere qualcosa di sbagliato. Il nostro lavoro è toglierti quella paura, un passaggio alla volta.</p>
         <div class="grid">
-          <article class="card reveal"><div class="num">01</div><h3>Progettazione</h3><p>Analisi del progetto, scelta dei materiali e preparazione del modello per la produzione.</p></article>
-          <article class="card reveal"><div class="num">02</div><h3>Produzione</h3><p>Lavorazione controllata strato dopo strato, con attenzione a tolleranze e finitura.</p></article>
-          <article class="card reveal"><div class="num">03</div><h3>Verifica</h3><p>Controllo finale delle dimensioni e della qualità prima della consegna.</p></article>
+          <article class="card reveal"><div class="num">01</div><h3>Prima capiamo, poi stampiamo</h3><p>Guardiamo la tua idea e ti diciamo con onestà se è fattibile, con quale materiale e a che prezzo. Se non conviene, te lo diciamo prima — non dopo.</p></article>
+          <article class="card reveal"><div class="num">02</div><h3>Produzione sotto controllo</h3><p>Stampa 3D e incisione laser seguite passo passo, strato dopo strato. Niente produzione alla cieca: ogni pezzo nasce per una persona precisa, la tua.</p></article>
+          <article class="card reveal"><div class="num">03</div><h3>Controllo prima della consegna</h3><p>Dimensioni, finitura, dettagli: verifichiamo tutto prima che il pezzo arrivi a te. Quello che ricevi deve farti dire “è proprio lui”.</p></article>
         </div>
 
         <div class="machines">
@@ -246,7 +262,7 @@
             <figcaption>
               <span class="tag">Stampa 3D</span>
               <h3>Bambu Lab A1 mini</h3>
-              <p>Prototipi e componenti di precisione, strato dopo strato, con finitura pulita.</p>
+              <p>Dal prototipo che valida la tua idea al componente che rimette in moto ciò che si era fermato.</p>
             </figcaption>
           </figure>
           <figure class="machine laser reveal">
@@ -254,7 +270,7 @@
             <figcaption>
               <span class="tag">Incisione laser</span>
               <h3>Dettaglio inciso a fuoco</h3>
-              <p>Motivi, scritte e personalizzazioni incise con un raggio sottile e preciso.</p>
+              <p>Un nome, una data, un logo: il dettaglio che trasforma un oggetto qualsiasi in <em>quell’</em>oggetto.</p>
             </figcaption>
           </figure>
         </div>
@@ -263,12 +279,29 @@
 
     <section id="processo">
       <div class="wrap">
-        <h2>Dal file al pezzo finito</h2>
+        <h2>Quattro passi.<br>Zero sorprese.</h2>
         <div class="steps">
-          <div class="step reveal"><strong>1. Brief</strong>Ci racconti obiettivo, dimensioni e utilizzo.</div>
-          <div class="step reveal"><strong>2. Valutazione</strong>Verifichiamo fattibilità, materiale e tempi.</div>
-          <div class="step reveal"><strong>3. Realizzazione</strong>Produciamo il componente con processo controllato.</div>
-          <div class="step reveal"><strong>4. Consegna</strong>Controllo qualità e spedizione o ritiro.</div>
+          <div class="step reveal"><strong>1. Mandaci l’idea</strong>Una foto, uno schizzo su carta, un file 3D: va bene tutto. Non serve essere esperti.</div>
+          <div class="step reveal"><strong>2. Preventivo chiaro</strong>Fattibilità, materiale, tempi e prezzo totale — prima di iniziare. Decidi tu, senza fretta e senza impegno.</div>
+          <div class="step reveal"><strong>3. Lo creiamo per te</strong>Produzione controllata e, se vuoi, foto di aggiornamento mentre il pezzo prende forma.</div>
+          <div class="step reveal"><strong>4. Lo tieni in mano</strong>Controllo finale e consegna. L’idea che avevi in testa, finalmente, esiste.</div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>Le domande che ti stai<br>già facendo</h2>
+        <div class="faq">
+          <details class="reveal"><summary>Non ho un file 3D. Posso comunque ordinare?</summary>
+            <p>Sì, ed è la situazione più comune. Mandaci una foto, le misure o anche uno schizzo: pensiamo noi a trasformarlo in un modello stampabile o in un’incisione. Tu porta l’idea, la parte tecnica è il nostro mestiere.</p></details>
+          <details class="reveal"><summary>Quanto costa?</summary>
+            <p>Dipende da dimensioni, materiale e tempo di lavorazione — per questo non spariamo prezzi a caso. Mandaci l’idea su WhatsApp e ricevi un preventivo chiaro e totale prima di decidere. Se il prezzo non ti convince, non ci devi nulla.</p></details>
+          <details class="reveal"><summary>E se il risultato non è come lo immaginavo?</summary>
+            <p>È esattamente per questo che partiamo dalla valutazione e dal controllo finale: fattibilità e dettagli si chiariscono prima della produzione, non dopo. E se qualcosa non torna, ne parliamo da persone, su WhatsApp, finché non troviamo la soluzione.</p></details>
+          <details class="reveal"><summary>Quanto tempo ci vuole?</summary>
+            <p>Te lo diciamo nel preventivo, in base al pezzo e alla coda di lavoro del momento. Preferiamo promettere un tempo vero e rispettarlo, piuttosto che un tempo bello da leggere.</p></details>
         </div>
       </div>
     </section>
@@ -276,9 +309,9 @@
     <section id="contatti">
       <div class="wrap">
         <div class="cta reveal">
-          <h2>Hai un progetto in mente?</h2>
-          <p class="sub" style="margin:0 auto 28px">Scrivici e valutiamo insieme la soluzione più adatta.</p>
-          <a class="btn" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20vorrei%20informazioni%20su%20un%20progetto.%20Potete%20aiutarmi%3F" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+          <h2>Il prossimo passo è piccolo.<br>Il risultato no.</h2>
+          <p class="sub" style="margin:0 auto 28px">Scrivici anche solo con una foto. La valutazione è gratuita e non ti impegna a nulla: l’unica cosa che rischi è scoprire che si può fare.</p>
+          <a class="btn" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Inizia da una foto su WhatsApp</a>
         </div>
       </div>
     </section>
@@ -304,13 +337,13 @@
       </div>
       <div class="wa-body">
         <div class="wa-bubble">
-          Ciao! 👋 Hai un progetto in mente o vuoi un’informazione?<br>
-          Scrivici pure: ti rispondiamo su WhatsApp.
+          Ciao! 👋 Hai un’idea da realizzare?<br>
+          Mandaci una foto: ti diciamo gratis se si può fare e quanto costerebbe.
           <small>LayerBeam</small>
         </div>
       </div>
       <div class="wa-actions">
-        <a class="wa-cta" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20vorrei%20informazioni%20su%20un%20progetto.%20Potete%20aiutarmi%3F" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4c1.7 1 3.7 1.5 5.8 1.5 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm5.9 16.9c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.1-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.8-.1l2.4 1.1c.4.2.6.3.7.5 0 .1 0 .7-.2 1.1Z"/></svg> Inizia la chat</a>
+        <a class="wa-cta" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4c1.7 1 3.7 1.5 5.8 1.5 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm5.9 16.9c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.1-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.8-.1l2.4 1.1c.4.2.6.3.7.5 0 .1 0 .7-.2 1.1Z"/></svg> Inizia la chat</a>
         <p class="wa-note">Si apre WhatsApp con un messaggio già pronto da inviare.</p>
       </div>
     </div>
