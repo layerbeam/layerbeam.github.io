@@ -8,19 +8,22 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Manrope:wght@400..800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <meta name="theme-color" content="#0c0e11">
-  <meta property="og:title" content="LayerBeam — La tua idea, forma perfetta">
+  <meta property="og:title" content="LayerBeam — Il pezzo che non trovi, lo ricreiamo">
   <meta property="og:description" content="Stampa 3D e incisione laser su misura, con la cura del dettaglio.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
   <meta property="og:url" content="https://layerbeam.github.io/">
-  <meta property="og:image" content="https://layerbeam.github.io/dettaglio-bambu.webp">
+  <meta property="og:image" content="https://layerbeam.github.io/stampa-ricambio-auto.webp">
   <style>
     :root{
       --bg:#0c0e11; --bg2:#111419; --ink:#f4f1ea; --muted:#a7adb8; --faint:#6f7682;
       --line:rgba(244,241,234,.13); --orange:#ff5a1f; --gold:#ffb03a; --green:#25d366;
-      --serif:Georgia,"Times New Roman",Times,serif;
-      --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      --serif:"Fraunces",Georgia,"Times New Roman",serif;
+      --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; --display:"Space Grotesk","Manrope",system-ui,sans-serif;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
@@ -342,6 +345,48 @@
       .catalog-list .cta{display:inline-block;padding:6px 9px;font-size:.72rem}
       .catalog-link{gap:10px}
     }
+
+    /* ===== Nav dinamica, font caratteristico, margini rifiniti ===== */
+    .wrap{width:min(1160px,calc(100% - 56px))}
+    section{padding-top:78px}
+    .sec-head{margin-bottom:42px}
+    h1,h2,h3{font-family:var(--display)}
+    h1 em,h2 em{font-family:var(--serif)}
+    header{transition:background .35s ease}
+    .nav{position:relative;overflow:hidden;transition:margin .35s ease,padding .35s ease,background .35s ease,box-shadow .35s ease,border-color .35s ease}
+    .nav::after{content:"";position:absolute;left:26px;right:26px;bottom:0;height:2px;border-radius:2px;
+      background:linear-gradient(90deg,var(--orange),var(--gold));transform-origin:left;
+      transform:scaleX(var(--scroll,0));opacity:.9}
+    .brand img{transition:transform .35s ease;transform-origin:left center}
+    .links{font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:600}
+    .links a{position:relative;padding:8px 2px;border-bottom:0}
+    .links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;
+      background:linear-gradient(90deg,var(--orange),var(--gold));transform:scaleX(0);transform-origin:left;
+      transition:transform .32s cubic-bezier(.22,1,.36,1)}
+    .links a:hover,.links a.active{color:var(--ink)}
+    .links a:hover::after,.links a.active::after{transform:scaleX(1)}
+    .nav .btn{font-family:var(--display);letter-spacing:.02em;position:relative;overflow:hidden}
+    .nav .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);
+      transform:translateX(-120%);transition:transform .6s ease}
+    .nav .btn:hover::after{transform:translateX(120%)}
+    header.scrolled .nav{margin-top:8px;padding-top:7px;padding-bottom:7px;
+      background:rgba(13,16,20,.92);border-color:rgba(255,176,58,.28);box-shadow:0 26px 60px rgba(0,0,0,.55)}
+    header.scrolled .brand img{transform:scale(.9)}
+    .hero-grid{gap:52px}
+    .service{gap:46px}
+    .service + .service{margin-top:34px}
+    @media(max-width:860px){
+      .wrap{width:calc(100% - 40px)}
+      section{padding-top:60px}
+      .sec-head{margin-bottom:30px}
+      .links{font-size:.74rem;letter-spacing:.1em}
+      .hero-grid{gap:30px}
+      .service{gap:20px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+      html{scroll-behavior:auto}
+    }
   </style>
 </head>
 <body>
@@ -410,7 +455,7 @@
 
         <article class="service">
           <figure class="media reveal">
-            <img src="dettaglio-bambu.webp" alt="Bambu Lab A1 mini durante la stampa di un pezzo bianco" width="1280" height="800" loading="lazy">
+            <img src="stampa-ricambio-auto.webp" alt="Stampante 3D che ricrea un componente auto nero" width="1280" height="800" loading="lazy">
           </figure>
           <div class="reveal d1">
             <span class="tag">Stampa 3D · Bambu Lab A1 mini</span>
@@ -422,7 +467,7 @@
 
         <article class="service flip">
           <figure class="media reveal">
-            <img src="incisione-laser.webp" alt="Incisione laser di un motivo geometrico su legno" width="1440" height="685" loading="lazy">
+            <img src="incisione-laser-metallo.webp" alt="Raggio laser che incide un motivo geometrico su una piastra metallica" width="1440" height="685" loading="lazy">
           </figure>
           <div class="reveal d1">
             <span class="tag">Incisione laser</span>
@@ -466,6 +511,8 @@
             <p>Dipende dal pezzo e dalla coda del momento. La data di consegna è scritta nell’offerta, e ci impegniamo a rispettarla.</p></details>
           <details class="reveal"><summary>E se il risultato non mi convince?</summary>
             <p>Dettagli e finitura si definiscono insieme prima della produzione, così il risultato finale è quello che ti aspetti.</p></details>
+          <details class="reveal"><summary>Quali materiali usate?</summary>
+            <p>Il materiale viene scelto in base all’uso del pezzo — resistenza, finitura e ambiente in cui lavorerà — e confermato nell’offerta prima della produzione. Per l’incisione verifichiamo prima che il materiale sia adatto al laser.</p></details>
           <details class="reveal"><summary>Come avvengono consegna e pagamento?</summary>
             <p>Modalità di consegna, tempi e pagamento vengono definiti e confermati nell’offerta, prima dell’inizio della produzione. Nessuna spesa viene aggiunta dopo senza il tuo accordo.</p></details>
 
@@ -566,6 +613,30 @@
       if (waPopup.classList.contains('open') && !e.target.closest('.wa-wrap')) setWa(false);
     });
     // Il popup si apre solo su richiesta: presentazione sempre pulita.
-  </script>
+  
+    // Nav dinamica: si compatta allo scorrimento, mostra l'avanzamento e la sezione attiva.
+    const headerEl = document.querySelector('header');
+    const navEl = document.querySelector('.nav');
+    const onScrollNav = () => {
+      const y = window.scrollY;
+      headerEl.classList.toggle('scrolled', y > 36);
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      navEl.style.setProperty('--scroll', max > 0 ? Math.min(1, y / max) : 0);
+    };
+    window.addEventListener('scroll', onScrollNav, {passive:true});
+    onScrollNav();
+    const navLinks = [...document.querySelectorAll('.links a')];
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, {rootMargin:'-38% 0px -55% 0px'});
+    ['catalogo','servizi','metodo','domande'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) sectionObserver.observe(el);
+    });
+</script>
 </body>
 </html>
