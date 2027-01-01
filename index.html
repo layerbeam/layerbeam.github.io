@@ -2,361 +2,391 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LayerBeam: stampa 3D e incisione laser su misura. Mandaci una foto o un’idea: valutazione gratuita, preventivo chiaro prima di iniziare.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="LayerBeam: stampa 3D e incisione laser su misura. Prototipi, componenti e personalizzazioni a partire da una foto, uno schizzo o un file.">
   <title>LayerBeam — Stampa 3D e incisione laser su misura</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="theme-color" content="#232b36">
-  <meta property="og:title" content="LayerBeam — La tua idea, resa reale">
-  <meta property="og:description" content="Prototipi, pezzi introvabili e oggetti personalizzati in stampa 3D e incisione laser. Valutazione gratuita su WhatsApp.">
+  <meta name="theme-color" content="#0c0e11">
+  <meta property="og:title" content="LayerBeam — La tua idea, forma perfetta">
+  <meta property="og:description" content="Stampa 3D e incisione laser su misura, con la cura del dettaglio.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
   <meta property="og:url" content="https://layerbeam.github.io/">
-  <meta property="og:image" content="https://layerbeam.github.io/apple-touch-icon.png">
+  <meta property="og:image" content="https://layerbeam.github.io/bambu-lab-a1-mini.webp">
   <style>
     :root{
-      --bg:#232b36; --bg-2:#1b222c; --panel:#2a333f; --text:#f7f9fb;
-      --muted:#aeb9c6; --orange:#ff5a1f; --line:rgba(255,255,255,.12);
-      --radius:20px;
+      --bg:#0c0e11; --bg2:#111419; --ink:#f4f1ea; --muted:#a7adb8; --faint:#6f7682;
+      --line:rgba(244,241,234,.13); --orange:#ff5a1f; --gold:#ffb03a; --green:#25d366;
+      --serif:Georgia,"Times New Roman",Times,serif;
+      --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(1000px 600px at 85% -10%,rgba(255,90,31,.18),transparent 60%),linear-gradient(180deg,var(--bg),var(--bg-2));color:var(--text)}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(1120px,92vw);margin:0 auto}
-    header{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(27,34,44,.78);border-bottom:1px solid var(--line);z-index:10}
-    .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:20px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:650;letter-spacing:-.02em;font-size:1.15rem}
-    .mark{width:42px;height:42px;flex:0 0 auto}
-    .brand img{height:42px;width:auto;display:block}
-    .hero-logo{width:min(340px,78vw);height:auto;display:block;margin:0 auto}
-    .links{display:flex;gap:26px;color:var(--muted);font-size:.95rem}
-    .links a:hover{color:#fff}
-    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;padding:12px 20px;border-radius:999px;font-weight:650;border:0;cursor:pointer}
-    .btn.secondary{background:transparent;border:1px solid var(--line);color:var(--text)}
-    .hero{padding:96px 0 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-    .eyebrow{color:var(--orange);text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:700}
-    h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:.98;letter-spacing:-.045em;margin:18px 0 22px}
-    h1 em{font-style:normal;color:var(--orange)}
-    .lead{color:var(--muted);font-size:1.15rem;line-height:1.65;max-width:36rem}
-    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-    .hero-card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:28px;padding:42px;text-align:center}
-    .hero-card .mark{width:min(260px,70vw);height:auto}
-    .hero-card p{letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-size:.78rem;margin:26px 0 0}
-    section{padding:72px 0}
-    h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.035em;margin:0 0 14px}
-    .sub{color:var(--muted);line-height:1.65;max-width:42rem}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
-    .card{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
-    .num{color:var(--orange);font-weight:800;letter-spacing:.14em}
-    .card h3{margin:16px 0 10px;font-size:1.2rem}
-    .card p{color:var(--muted);line-height:1.6;margin:0}
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
-    .step{border-top:2px solid var(--line);padding-top:18px;color:var(--muted);line-height:1.55}
-    .step strong{display:block;color:var(--text);margin-bottom:8px}
-    .cta{background:linear-gradient(135deg,rgba(255,90,31,.22),rgba(255,255,255,.04));border:1px solid var(--line);border-radius:28px;padding:48px;text-align:center}
-    footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.92rem}
-    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    img{max-width:100%}
-    @media(max-width:820px){
-      .wrap{width:min(1120px,90vw)}
-      .nav{padding:12px 0}
-      .brand img{height:36px}
-      .nav .btn{padding:10px 14px;font-size:.92rem;white-space:nowrap}
-      .links{display:none}
-      .hero{grid-template-columns:1fr;padding:52px 0 48px;gap:34px}
-      h1{font-size:clamp(2.45rem,11vw,3.4rem)}
-      .lead{font-size:1.05rem}
-      .hero-card{padding:30px 22px;border-radius:22px}
-      section{padding:48px 0}
-      .grid,.steps{grid-template-columns:1fr;gap:14px;margin-top:28px}
-      .card{padding:22px}
-      .cta{padding:34px 22px;border-radius:22px}
-      .foot{flex-direction:column;gap:8px}
-    }
-    @media(max-width:480px){
-      .brand img{height:32px;max-width:48vw}
-      .nav .btn{display:none}
-      .hero{padding-top:42px}
-      .actions{flex-direction:column;align-items:stretch}
-      .actions .btn{justify-content:center;padding:14px 20px}
-      .hero-logo{width:min(300px,82vw)}
-      .eyebrow{letter-spacing:.16em}
-    }
-
-    /* ===== GUI polish ===== */
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
     ::selection{background:var(--orange);color:#fff}
-    :focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:6px}
-    body{overflow-x:hidden}
-    body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-      background:
-        repeating-linear-gradient(180deg,transparent 0 118px,rgba(255,255,255,.028) 118px 119px),
-        radial-gradient(700px 420px at 12% 8%,rgba(255,90,31,.10),transparent 65%),
-        radial-gradient(800px 520px at 92% 78%,rgba(90,140,255,.08),transparent 65%)}
-    header,main,footer{position:relative;z-index:1}
-    header{box-shadow:0 10px 34px rgba(0,0,0,.22)}
-    .btn{transition:transform .22s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease;box-shadow:0 10px 26px rgba(255,90,31,.28)}
-    .btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(255,90,31,.36)}
-    .btn.secondary{box-shadow:none;background:rgba(255,255,255,.03)}
-    .btn.secondary:hover{border-color:rgba(255,255,255,.34);background:rgba(255,255,255,.07)}
-    h1 em{background:linear-gradient(92deg,#ff5a1f,#ffb03a);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .hero-card{position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.10)}
-    .hero-card::after{content:"";position:absolute;top:-20%;bottom:-20%;width:2px;right:22%;
-      background:linear-gradient(180deg,transparent,var(--orange),transparent);opacity:.55;filter:blur(.4px)}
-    .hero-logo{animation:floaty 6s ease-in-out infinite;filter:drop-shadow(0 14px 26px rgba(0,0,0,.35))}
-    @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-    .card{position:relative;overflow:hidden;transition:transform .25s ease,border-color .25s ease,background .25s ease;box-shadow:0 16px 40px rgba(0,0,0,.18)}
-    .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--orange),transparent 72%);opacity:0;transition:opacity .25s ease}
-    .card:hover{transform:translateY(-5px);border-color:rgba(255,90,31,.42);background:rgba(255,255,255,.06)}
-    .card:hover::before{opacity:1}
-    .step{transition:border-color .25s ease}
-    .step:hover{border-top-color:var(--orange)}
-    .cta{box-shadow:0 30px 70px rgba(0,0,0,.28)}
-    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%}
+    :focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+    .wrap{width:min(1180px,92vw);margin:0 auto}
+    #progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--orange),var(--gold));z-index:100}
+
+    /* Testata */
+    header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(12,14,17,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+    .brand img{height:38px;width:auto;display:block}
+    .links{display:flex;gap:34px;color:var(--muted);font-size:.92rem;letter-spacing:.02em}
+    .links a{padding:6px 0;border-bottom:1px solid transparent;transition:color .25s,border-color .25s}
+    .links a:hover{color:var(--ink);border-color:var(--orange)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:15px 28px;
+      font-weight:650;font-size:.98rem;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease}
+    .btn.primary{background:var(--ink);color:#101216}
+    .btn.primary:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(244,241,234,.16)}
+    .btn.ghost{border:1px solid var(--line);color:var(--ink)}
+    .btn.ghost:hover{border-color:rgba(244,241,234,.45);transform:translateY(-2px)}
+    .btn.small{padding:11px 20px;font-size:.9rem}
+    .btn .arr{transition:transform .25s ease}
+    .btn:hover .arr{transform:translateX(3px)}
+
+    /* Hero */
+    .hero{position:relative;padding:168px 0 0}
+    .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+      background:radial-gradient(820px 460px at 84% 6%,rgba(255,90,31,.14),transparent 62%),
+                 radial-gradient(700px 500px at 6% 30%,rgba(244,241,234,.05),transparent 60%)}
+    .hero .wrap{position:relative}
+    .label{display:flex;align-items:center;gap:14px;text-transform:uppercase;letter-spacing:.26em;font-size:.74rem;font-weight:700;color:var(--gold)}
+    .label::before{content:"";width:38px;height:1px;background:var(--orange)}
+    h1{font-size:clamp(3rem,8.4vw,6.6rem);line-height:.98;letter-spacing:-.035em;font-weight:600;margin:28px 0 26px;max-width:11ch}
+    h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;
+      background:linear-gradient(94deg,var(--orange),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{color:var(--muted);font-size:clamp(1.05rem,1.6vw,1.22rem);line-height:1.7;max-width:38rem;margin:0}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+    .meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;color:var(--faint);font-size:.9rem}
+    .meta span{display:inline-flex;gap:8px;align-items:center}
+    .meta i{color:var(--orange);font-style:normal;font-weight:800}
+    .hero-media{position:relative;margin-top:64px;border-radius:26px;overflow:hidden;border:1px solid var(--line);
+      box-shadow:0 50px 110px rgba(0,0,0,.55)}
+    .hero-media img{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;object-position:72% center;
+      animation:glow 7s ease-in-out infinite}
+    .hero-media figcaption{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+      padding:52px 28px 22px;background:linear-gradient(180deg,transparent,rgba(6,8,10,.86));color:#e8e4da;font-size:.92rem}
+    .hero-media figcaption b{letter-spacing:.14em;text-transform:uppercase;font-size:.76rem;color:var(--gold)}
+    @keyframes glow{0%,100%{filter:brightness(.96) saturate(1.02)}50%{filter:brightness(1.1) saturate(1.12)}}
+
+    /* Sezioni */
+    section{padding:118px 0 0}
+    .sec-head{display:grid;grid-template-columns:auto 1fr;gap:18px 42px;align-items:end;margin-bottom:56px}
+    .sec-num{font-family:var(--serif);font-style:italic;color:var(--faint);font-size:1.05rem;padding-bottom:12px}
+    h2{font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.05;letter-spacing:-.03em;font-weight:600;margin:0;max-width:18ch}
+    h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold)}
+
+    /* Servizi editoriali */
+    .service{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding:54px 0;border-top:1px solid var(--line)}
+    .service.flip{grid-template-columns:.75fr 1.25fr}
+    .service.flip .media{order:2}
+    .media{position:relative;margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 34px 80px rgba(0,0,0,.45)}
+    .media img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;animation:glow 6s ease-in-out infinite;
+      transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s ease}
+    .service.flip .media img{animation-delay:2.4s}
+    .media::after{content:"";position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(115deg,transparent 34%,rgba(255,255,255,.16) 49%,rgba(255,90,31,.13) 55%,transparent 71%);
+      transform:translateX(-135%);animation:shine 7s ease-in-out infinite}
+    .service.flip .media::after{animation-delay:3.2s}
+    @keyframes shine{0%,58%{transform:translateX(-135%)}88%,100%{transform:translateX(135%)}}
+    .media:hover img{transform:scale(1.04);filter:brightness(1.16) saturate(1.14)}
+    .service .tag{text-transform:uppercase;letter-spacing:.24em;font-size:.73rem;font-weight:700;color:var(--gold)}
+    .service h3{font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.025em;margin:14px 0 14px;font-weight:600}
+    .service p{color:var(--muted);line-height:1.72;margin:0;font-size:1.02rem}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px;padding:0;list-style:none}
+    .chips li{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.86rem;color:#d8d3c8}
+
+    /* Metodo */
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+    .step{padding:38px 34px 8px 0}
+    .step + .step{border-left:1px solid var(--line);padding-left:34px}
+    .step .n{font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--orange)}
+    .step h3{margin:16px 0 10px;font-size:1.28rem;letter-spacing:-.02em}
+    .step p{color:var(--muted);line-height:1.68;margin:0}
+    .note{margin-top:38px;color:var(--faint);font-size:.96rem}
+    .note b{color:var(--ink);font-weight:650}
+
+    /* Domande */
+    .faq{border-top:1px solid var(--line);max-width:880px}
+    .faq details{border-bottom:1px solid var(--line)}
+    .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;
+      padding:26px 2px;font-size:1.12rem;font-weight:600;letter-spacing:-.01em}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";color:var(--orange);font-size:1.5rem;font-weight:400;transition:transform .3s ease}
+    .faq details[open] summary::after{transform:rotate(45deg)}
+    .faq p{color:var(--muted);line-height:1.72;margin:0;padding:0 2px 28px;max-width:44rem}
+
+    /* Chiusura */
+    .closing{margin:118px 0 0;padding:104px 0;text-align:center;position:relative;border-top:1px solid var(--line)}
+    .closing::before{content:"";position:absolute;inset:0;pointer-events:none;
+      background:radial-gradient(680px 380px at 50% 110%,rgba(255,90,31,.17),transparent 65%)}
+    .closing .wrap{position:relative}
+    .closing .label{justify-content:center}
+    .closing .label::after{content:"";width:38px;height:1px;background:var(--orange)}
+    .closing h2{margin:24px auto 18px}
+    .closing p{color:var(--muted);line-height:1.7;max-width:34rem;margin:0 auto 36px}
+    .closing small{display:block;margin-top:20px;color:var(--faint)}
+
+    footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--faint);font-size:.9rem}
+    .foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .foot img{height:30px;width:auto;opacity:.92}
+    .foot a:hover{color:var(--ink)}
+
+    /* Comparsa allo scorrimento */
+    .reveal{opacity:0;transform:translateY(26px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
     .reveal.visible{opacity:1;transform:none}
-    /* ===== Finestra WhatsApp ===== */
-    .wa-wrap{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:14px;
-      padding-bottom:env(safe-area-inset-bottom)}
-    .wa-popup{width:min(330px,calc(100vw - 32px));background:#fff;color:#17212b;border-radius:20px;overflow:hidden;
-      box-shadow:0 28px 70px rgba(0,0,0,.45);transform-origin:bottom right;
-      opacity:0;transform:translateY(14px) scale(.96);pointer-events:none;transition:opacity .28s ease,transform .28s ease}
+    .d1{transition-delay:.08s}.d2{transition-delay:.16s}
+
+    /* Finestra WhatsApp */
+    .wa-wrap{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+    .wa-popup{width:min(332px,calc(100vw - 28px));background:#fff;color:#17212b;border-radius:22px;overflow:hidden;
+      box-shadow:0 34px 80px rgba(0,0,0,.55);transform-origin:bottom right;opacity:0;transform:translateY(14px) scale(.96);
+      pointer-events:none;transition:opacity .3s ease,transform .3s ease}
     .wa-popup.open{opacity:1;transform:none;pointer-events:auto}
-    .wa-head{background:linear-gradient(135deg,#075e54,#128c7e);color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:center}
-    .wa-avatar{width:44px;height:44px;border-radius:50%;background:#232b36;display:grid;place-items:center;flex:0 0 auto;overflow:hidden}
+    .wa-head{background:#101216;color:var(--ink);padding:17px 18px;display:flex;gap:12px;align-items:center}
+    .wa-avatar{width:44px;height:44px;border-radius:50%;background:#1b1f26;display:grid;place-items:center;flex:0 0 auto}
     .wa-avatar img{width:34px;height:34px}
-    .wa-head strong{display:block;font-size:1rem;line-height:1.2}
-    .wa-head span{display:flex;align-items:center;gap:6px;font-size:.83rem;opacity:.92;margin-top:3px}
-    .wa-dot{width:8px;height:8px;border-radius:50%;background:#25d366;box-shadow:0 0 0 3px rgba(37,211,102,.25)}
-    .wa-close{margin-left:auto;background:transparent;border:0;color:#fff;font-size:1.35rem;line-height:1;cursor:pointer;padding:6px}
-    .wa-body{padding:18px;background:#ece5dd;background-image:radial-gradient(rgba(0,0,0,.045) 1px,transparent 1px);background-size:14px 14px}
-    .wa-bubble{background:#fff;border-radius:4px 14px 14px 14px;padding:13px 15px;box-shadow:0 2px 6px rgba(0,0,0,.10);line-height:1.5;font-size:.96rem}
-    .wa-bubble small{display:block;text-align:right;color:#8696a0;margin-top:6px;font-size:.72rem}
-    .wa-actions{padding:14px 16px 16px;background:#f0f2f5}
-    .wa-cta{display:flex;justify-content:center;align-items:center;gap:9px;background:#25d366;color:#fff;font-weight:700;
-      padding:14px 18px;border-radius:999px;box-shadow:0 12px 26px rgba(37,211,102,.34);transition:transform .2s ease,box-shadow .2s ease}
-    .wa-cta:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(37,211,102,.42)}
+    .wa-head strong{display:block;line-height:1.2}
+    .wa-head span{display:flex;align-items:center;gap:7px;font-size:.83rem;color:#b9bec8;margin-top:3px}
+    .wa-dot{width:8px;height:8px;border-radius:50%;background:var(--green)}
+    .wa-close{margin-left:auto;background:none;border:0;color:var(--ink);font-size:1.4rem;line-height:1;cursor:pointer;padding:8px}
+    .wa-body{padding:18px;background:#ece5dd}
+    .wa-bubble{background:#fff;border-radius:4px 16px 16px 16px;padding:14px 16px;box-shadow:0 2px 7px rgba(0,0,0,.1);line-height:1.55;font-size:.97rem}
+    .wa-actions{padding:15px 16px 17px;background:#f4f1ea}
+    .wa-cta{display:flex;justify-content:center;align-items:center;gap:9px;background:var(--green);color:#fff;font-weight:700;
+      padding:15px 18px;border-radius:999px;transition:transform .2s ease}
+    .wa-cta:hover{transform:translateY(-2px)}
     .wa-cta svg{width:22px;height:22px;flex:0 0 auto;fill:currentColor}
-    .wa-note{text-align:center;color:#667781;font-size:.78rem;margin:10px 0 0}
-    .wa-fab{position:relative;width:62px;height:62px;border-radius:50%;border:0;cursor:pointer;background:#25d366;color:#fff;
-      display:grid;place-items:center;box-shadow:0 16px 38px rgba(0,0,0,.38),0 10px 24px rgba(37,211,102,.35);
-      transition:transform .2s ease}
-    .wa-fab:hover{transform:translateY(-3px) scale(1.03)}
-    .wa-fab::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(37,211,102,.55);animation:wa-pulse 2.2s ease-out infinite}
-    @keyframes wa-pulse{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+    .wa-fab{position:relative;width:62px;height:62px;border-radius:50%;border:0;cursor:pointer;background:var(--green);color:#fff;
+      display:grid;place-items:center;box-shadow:0 18px 42px rgba(0,0,0,.45);transition:transform .2s ease}
+    .wa-fab:hover{transform:translateY(-3px)}
+    .wa-fab::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(37,211,102,.5);animation:pulse 2.4s ease-out infinite}
+    @keyframes pulse{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
     .wa-fab svg{width:32px;height:32px;fill:currentColor}
     .wa-badge{position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#ff3b30;color:#fff;
-      font-size:.72rem;font-weight:800;display:grid;place-items:center;border:2px solid #1b222c;z-index:1}
+      font-size:.72rem;font-weight:800;display:grid;place-items:center;border:2px solid var(--bg);z-index:1}
     .wa-badge.hidden{display:none}
-    @media(max-width:480px){
-      .wa-wrap{right:14px;bottom:14px}
-      .wa-fab{width:58px;height:58px}
-      .wa-popup{width:calc(100vw - 28px)}
+    .mobile-bar{display:none}
+
+    /* Telefono: visione finale curata */
+    @media(max-width:860px){
+      .links{display:none}
+      .nav{padding:13px 0}
+      .brand img{height:33px}
+      .hero{padding-top:128px}
+      h1{font-size:clamp(2.75rem,13.5vw,4.2rem)}
+      .actions{flex-direction:column;align-items:stretch}
+      .actions .btn{padding:17px 24px;font-size:1rem}
+      .hero-media{margin-top:46px;border-radius:20px}
+      .hero-media img{aspect-ratio:4/3;object-position:76% center}
+      .hero-media figcaption{padding:44px 20px 18px;font-size:.88rem}
+      section{padding-top:82px}
+      .sec-head{grid-template-columns:1fr;gap:10px;margin-bottom:38px}
+      .sec-num{padding:0}
+      .service,.service.flip{grid-template-columns:1fr;gap:28px;padding:40px 0}
+      .service.flip .media{order:0}
+      .media img{aspect-ratio:4/3}
+      .steps{grid-template-columns:1fr}
+      .step{padding:30px 0 4px}
+      .step + .step{border-left:0;border-top:1px solid var(--line);padding-left:0;margin-top:26px}
+      .faq summary{font-size:1.04rem;padding:23px 2px}
+      .closing{margin-top:82px;padding:78px 0 88px}
+      footer{padding-bottom:118px}
+      .foot{flex-direction:column;align-items:flex-start}
+      .wa-fab{display:none}
+      .wa-wrap{right:14px;bottom:calc(92px + env(safe-area-inset-bottom))}
+      .mobile-bar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:55;
+        align-items:center;gap:14px;padding:12px 12px 12px 20px;border-radius:20px;
+        background:rgba(17,20,25,.88);backdrop-filter:blur(18px);border:1px solid var(--line);
+        box-shadow:0 24px 56px rgba(0,0,0,.5)}
+      .mobile-bar div{line-height:1.3}
+      .mobile-bar b{display:block;font-size:.95rem}
+      .mobile-bar span{color:var(--muted);font-size:.82rem}
+      .mobile-bar a{margin-left:auto;background:var(--green);color:#fff;font-weight:700;border-radius:14px;padding:14px 18px;white-space:nowrap}
     }
     @media(prefers-reduced-motion:reduce){
       *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
       .reveal{opacity:1;transform:none}
     }
-
-    /* ===== Galleria macchine: luminosità animata ===== */
-    .machines{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
-    .machine{position:relative;margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);
-      box-shadow:0 24px 56px rgba(0,0,0,.34);background:#141a22;isolation:isolate}
-    .machine img{display:block;width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;
-      animation:glow 5.5s ease-in-out infinite;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s ease}
-    .machine.laser img{animation-delay:2.2s}
-    .machine.printer img{object-position:78% center}
-    @keyframes glow{
-      0%,100%{filter:brightness(.94) saturate(1.02)}
-      50%{filter:brightness(1.13) saturate(1.14)}
-    }
-    .machine::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-      background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.20) 48%,rgba(255,90,31,.16) 54%,transparent 70%);
-      transform:translateX(-130%);animation:shine 6.5s ease-in-out infinite}
-    .machine.laser::before{animation-delay:3s}
-    @keyframes shine{0%,55%{transform:translateX(-130%)}85%,100%{transform:translateX(130%)}}
-    .machine::after{content:"";position:absolute;inset:auto 0 0 0;height:58%;z-index:1;pointer-events:none;
-      background:linear-gradient(180deg,transparent,rgba(10,14,20,.88))}
-    .machine:hover img{transform:scale(1.045);filter:brightness(1.18) saturate(1.16)}
-    .machine figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:24px}
-    .machine .tag{display:inline-block;color:#ffb03a;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:800;margin-bottom:8px}
-    .machine h3{margin:0 0 6px;font-size:1.35rem;letter-spacing:-.02em}
-    .machine p{margin:0;color:#d3dce6;line-height:1.5;font-size:.96rem;max-width:26rem}
-    @media(max-width:820px){
-      .machines{grid-template-columns:1fr;gap:14px}
-      .machine img{aspect-ratio:16/11}
-      .machine figcaption{padding:20px}
-    }
-
-    .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:var(--muted);font-size:.92rem}
-    .trust span{display:inline-flex;align-items:center;gap:7px}
-    .trust i{color:var(--orange);font-style:normal;font-weight:800}
-    .faq{display:grid;gap:12px;margin-top:32px;max-width:820px}
-    .faq details{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
-    .faq summary{cursor:pointer;font-weight:650;list-style:none}
-    .faq summary::-webkit-details-marker{display:none}
-    .faq summary::after{content:"+";float:right;color:var(--orange);font-weight:800}
-    .faq details[open ] summary::after{content:"–"}
-    .faq p{color:var(--muted);line-height:1.65;margin:12px 0 0}
   </style>
 </head>
 <body>
-  <!-- Marchio: barre a strati tagliate da un raggio verticale -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="layerbeam-mark" viewBox="0 0 120 120">
-      <rect x="12" y="24" width="96" height="13" rx="3" fill="#fff"/>
-      <rect x="12" y="47" width="86" height="13" rx="3" fill="#fff" opacity=".88"/>
-      <rect x="12" y="70" width="74" height="13" rx="3" fill="#fff" opacity=".62"/>
-      <rect x="12" y="93" width="60" height="13" rx="3" fill="#fff" opacity=".34"/>
-      <path d="M84 6 L86.5 60 L84 114 L81.5 60 Z" fill="#ff5a1f"/>
-    </symbol>
-  </svg>
+  <div id="progress" aria-hidden="true"></div>
 
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#" aria-label="LayerBeam — pagina iniziale"><img src="logo.svg" alt="LayerBeam" width="392" height="96"></a>
-      <nav class="links">
-        <a href="#tecnologia">Cosa creiamo</a>
-        <a href="#processo">Come funziona</a>
-        <a href="#faq">Domande</a>
+      <a class="brand" href="#" aria-label="LayerBeam — pagina iniziale"><img src="logo.svg" alt="Marchio LayerBeam" width="392" height="96"></a>
+      <nav class="links" aria-label="Sezioni del sito">
+        <a href="#servizi">Servizi</a>
+        <a href="#metodo">Metodo</a>
+        <a href="#domande">Domande</a>
       </nav>
-      <a class="btn" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Valutazione gratuita</a>
+      <a class="btn primary small" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Valutazione gratuita</a>
     </div>
   </header>
 
   <main>
-    <div class="wrap hero">
-      <div>
-        <div class="eyebrow">Stampa 3D · Incisione laser · Su misura</div>
-        <h1>La tua idea merita<br>di <em>esistere.</em></h1>
-        <p class="lead">Un prototipo da toccare con mano, un pezzo introvabile da sostituire, un regalo che nessun negozio vende: mandaci una foto, uno schizzo o un file. Ti diciamo subito se si può fare, quanto costa e in quanto tempo — <strong>prima</strong> che tu spenda un euro.</p>
-        <div class="actions">
-          <a class="btn" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Raccontaci la tua idea</a>
-          <a class="btn secondary" href="#tecnologia">Guarda cosa creiamo</a>
+    <!-- Apertura -->
+    <div class="hero">
+      <div class="wrap">
+        <div class="label reveal">Stampa 3D · Incisione laser</div>
+        <h1 class="reveal d1">La tua idea,<br><em>forma perfetta.</em></h1>
+        <p class="lead reveal d2">Prototipi, componenti e incisioni personalizzate, realizzati su misura a partire da una foto, uno schizzo o un file.</p>
+        <div class="actions reveal d2">
+          <a class="btn primary" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Inizia su WhatsApp <span class="arr">→</span></a>
+          <a class="btn ghost" href="#servizi">Scopri i servizi</a>
         </div>
-        <div class="trust">
-          <span><i>✓</i> Valutazione gratuita</span>
-          <span><i>✓</i> Preventivo prima di iniziare</span>
+        <div class="meta reveal d2">
+          <span><i>✓</i> Preventivo chiaro</span>
           <span><i>✓</i> Nessun impegno</span>
+          <span><i>✓</i> Risposta personale</span>
         </div>
-      </div>
-      <div class="hero-card">
-        <img class="hero-logo" src="logo.svg" alt="Marchio LayerBeam" width="392" height="96">
-        <p>Precisione in ogni strato</p>
+        <figure class="hero-media reveal">
+          <img src="bambu-lab-a1-mini.webp" alt="Stampante 3D Bambu Lab A1 mini con un oggetto geometrico appena stampato" width="1440" height="685">
+          <figcaption><b>Stampa 3D</b><span>Precisione in ogni strato</span></figcaption>
+        </figure>
       </div>
     </div>
 
-    <section id="tecnologia">
+    <!-- Servizi -->
+    <section id="servizi">
       <div class="wrap">
-        <h2>Non compri una stampa.<br>Compri la certezza che <em style="font-style:normal;color:var(--orange)">funzioni.</em></h2>
-        <p class="sub">Chi ordina un oggetto su misura ha una sola paura: pagare e ricevere qualcosa di sbagliato. Il nostro lavoro è toglierti quella paura, un passaggio alla volta.</p>
-        <div class="grid">
-          <article class="card reveal"><div class="num">01</div><h3>Prima capiamo, poi stampiamo</h3><p>Guardiamo la tua idea e ti diciamo con onestà se è fattibile, con quale materiale e a che prezzo. Se non conviene, te lo diciamo prima — non dopo.</p></article>
-          <article class="card reveal"><div class="num">02</div><h3>Produzione sotto controllo</h3><p>Stampa 3D e incisione laser seguite passo passo, strato dopo strato. Niente produzione alla cieca: ogni pezzo nasce per una persona precisa, la tua.</p></article>
-          <article class="card reveal"><div class="num">03</div><h3>Controllo prima della consegna</h3><p>Dimensioni, finitura, dettagli: verifichiamo tutto prima che il pezzo arrivi a te. Quello che ricevi deve farti dire “è proprio lui”.</p></article>
+        <div class="sec-head reveal">
+          <span class="sec-num">01</span>
+          <h2>Due tecniche.<br>Una sola ossessione: <em>il dettaglio.</em></h2>
         </div>
 
-        <div class="machines">
-          <figure class="machine printer reveal">
-            <img src="bambu-lab-a1-mini.webp" alt="Stampante 3D Bambu Lab A1 mini che stampa un oggetto geometrico bianco" width="1440" height="685" loading="lazy">
-            <figcaption>
-              <span class="tag">Stampa 3D</span>
-              <h3>Bambu Lab A1 mini</h3>
-              <p>Dal prototipo che valida la tua idea al componente che rimette in moto ciò che si era fermato.</p>
-            </figcaption>
+        <article class="service">
+          <figure class="media reveal">
+            <img src="bambu-lab-a1-mini.webp" alt="Bambu Lab A1 mini durante la stampa di un pezzo bianco" width="1440" height="685" loading="lazy">
           </figure>
-          <figure class="machine laser reveal">
-            <img src="incisione-laser.webp" alt="Incisione laser di un motivo geometrico su legno con scintille arancioni" width="1440" height="685" loading="lazy">
-            <figcaption>
-              <span class="tag">Incisione laser</span>
-              <h3>Dettaglio inciso a fuoco</h3>
-              <p>Un nome, una data, un logo: il dettaglio che trasforma un oggetto qualsiasi in <em>quell’</em>oggetto.</p>
-            </figcaption>
+          <div class="reveal d1">
+            <span class="tag">Stampa 3D</span>
+            <h3>Bambu Lab A1 mini</h3>
+            <p>Il prototipo che valida la tua idea, il ricambio che non si trova più, l’oggetto che finora esisteva solo nella tua testa.</p>
+            <ul class="chips"><li>Prototipi</li><li>Ricambi</li><li>Pezzi unici</li></ul>
+          </div>
+        </article>
+
+        <article class="service flip">
+          <figure class="media reveal">
+            <img src="incisione-laser.webp" alt="Incisione laser di un motivo geometrico su legno" width="1440" height="685" loading="lazy">
           </figure>
-        </div>
+          <div class="reveal d1">
+            <span class="tag">Incisione laser</span>
+            <h3>Inciso a fuoco, per sempre</h3>
+            <p>Un nome, una data, un marchio: il segno sottile e preciso che trasforma un oggetto qualsiasi in <em>quell’</em>oggetto.</p>
+            <ul class="chips"><li>Personalizzazioni</li><li>Targhe</li><li>Regali</li></ul>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="processo">
+    <!-- Metodo -->
+    <section id="metodo">
       <div class="wrap">
-        <h2>Quattro passi.<br>Zero sorprese.</h2>
+        <div class="sec-head reveal">
+          <span class="sec-num">02</span>
+          <h2>Semplice, dall’inizio<br>alla <em>consegna.</em></h2>
+        </div>
         <div class="steps">
-          <div class="step reveal"><strong>1. Mandaci l’idea</strong>Una foto, uno schizzo su carta, un file 3D: va bene tutto. Non serve essere esperti.</div>
-          <div class="step reveal"><strong>2. Preventivo chiaro</strong>Fattibilità, materiale, tempi e prezzo totale — prima di iniziare. Decidi tu, senza fretta e senza impegno.</div>
-          <div class="step reveal"><strong>3. Lo creiamo per te</strong>Produzione controllata e, se vuoi, foto di aggiornamento mentre il pezzo prende forma.</div>
-          <div class="step reveal"><strong>4. Lo tieni in mano</strong>Controllo finale e consegna. L’idea che avevi in testa, finalmente, esiste.</div>
+          <div class="step reveal"><span class="n">1</span><h3>Raccontaci</h3><p>Una foto, uno schizzo o un file: basta questo per partire.</p></div>
+          <div class="step reveal d1"><span class="n">2</span><h3>Approva</h3><p>Prezzo totale e tempi, confermati prima che la macchina si accenda.</p></div>
+          <div class="step reveal d2"><span class="n">3</span><h3>Ricevi</h3><p>Controllo finale, poi il pezzo arriva nelle tue mani.</p></div>
         </div>
+        <p class="note reveal"><b>Onestà prima di tutto:</b> se un’idea non è fattibile, te lo diciamo subito.</p>
       </div>
     </section>
 
-
-    <section id="faq">
+    <!-- Domande -->
+    <section id="domande">
       <div class="wrap">
-        <h2>Le domande che ti stai<br>già facendo</h2>
+        <div class="sec-head reveal">
+          <span class="sec-num">03</span>
+          <h2>Domande <em>frequenti</em></h2>
+        </div>
         <div class="faq">
-          <details class="reveal"><summary>Non ho un file 3D. Posso comunque ordinare?</summary>
-            <p>Sì, ed è la situazione più comune. Mandaci una foto, le misure o anche uno schizzo: pensiamo noi a trasformarlo in un modello stampabile o in un’incisione. Tu porta l’idea, la parte tecnica è il nostro mestiere.</p></details>
-          <details class="reveal"><summary>Quanto costa?</summary>
-            <p>Dipende da dimensioni, materiale e tempo di lavorazione — per questo non spariamo prezzi a caso. Mandaci l’idea su WhatsApp e ricevi un preventivo chiaro e totale prima di decidere. Se il prezzo non ti convince, non ci devi nulla.</p></details>
-          <details class="reveal"><summary>E se il risultato non è come lo immaginavo?</summary>
-            <p>È esattamente per questo che partiamo dalla valutazione e dal controllo finale: fattibilità e dettagli si chiariscono prima della produzione, non dopo. E se qualcosa non torna, ne parliamo da persone, su WhatsApp, finché non troviamo la soluzione.</p></details>
-          <details class="reveal"><summary>Quanto tempo ci vuole?</summary>
-            <p>Te lo diciamo nel preventivo, in base al pezzo e alla coda di lavoro del momento. Preferiamo promettere un tempo vero e rispettarlo, piuttosto che un tempo bello da leggere.</p></details>
+          <details class="reveal"><summary>Non ho un file 3D, posso ordinare lo stesso?</summary>
+            <p>Certo: è il caso più comune. Tu porti l’idea, noi la trasformiamo in un modello pronto da stampare o incidere.</p></details>
+          <details class="reveal"><summary>Come viene calcolato il prezzo?</summary>
+            <p>Dimensioni, materiale e tempo di lavorazione. Lo conosci per intero prima di decidere: nessuna sorpresa a lavoro finito.</p></details>
+          <details class="reveal"><summary>Quanto tempo serve?</summary>
+            <p>Dipende dal pezzo e dalla coda del momento. La data di consegna è scritta nell’offerta, e ci impegniamo a rispettarla.</p></details>
+          <details class="reveal"><summary>E se il risultato non mi convince?</summary>
+            <p>Dettagli e finitura si definiscono insieme prima della produzione, così il risultato finale è quello che ti aspetti.</p></details>
         </div>
       </div>
     </section>
 
-    <section id="contatti">
+    <!-- Chiusura -->
+    <div class="closing" id="contatti">
       <div class="wrap">
-        <div class="cta reveal">
-          <h2>Il prossimo passo è piccolo.<br>Il risultato no.</h2>
-          <p class="sub" style="margin:0 auto 28px">Scrivici anche solo con una foto. La valutazione è gratuita e non ti impegna a nulla: l’unica cosa che rischi è scoprire che si può fare.</p>
-          <a class="btn" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Inizia da una foto su WhatsApp</a>
-        </div>
+        <div class="label reveal">LayerBeam</div>
+        <h2 class="reveal d1">Pronto a vederla <em>esistere?</em></h2>
+        <p class="reveal d2">Mandaci una foto della tua idea. Ti rispondiamo personalmente, con la stessa cura che mettiamo in ogni strato.</p>
+        <a class="btn primary reveal d2" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Scrivici su WhatsApp <span class="arr">→</span></a>
+        <small class="reveal d2">Ottima scelta: il primo passo è anche il più facile.</small>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer>
     <div class="wrap foot">
-      <span>© <span id="year"></span> LayerBeam</span>
-      <span>layerbeam.github.io</span>
+      <img src="logo.svg" alt="Marchio LayerBeam" width="392" height="96">
+      <span>© <span id="year"></span> LayerBeam · Stampa 3D e incisione laser</span>
+      <a href="#">Torna su ↑</a>
     </div>
   </footer>
 
+  <!-- Barra telefono -->
+  <div class="mobile-bar">
+    <div><b>Hai un’idea?</b><span>Valutazione gratuita</span></div>
+    <a href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
   <!-- Finestra WhatsApp -->
   <div class="wa-wrap">
-    <div class="wa-popup" id="waPopup" role="dialog" aria-label="Chat WhatsApp LayerBeam" aria-hidden="true">
+    <div class="wa-popup" id="waPopup" role="dialog" aria-label="Conversazione WhatsApp con LayerBeam" aria-hidden="true">
       <div class="wa-head">
         <div class="wa-avatar"><img src="favicon.svg" alt=""></div>
         <div>
           <strong>LayerBeam</strong>
           <span><i class="wa-dot"></i> Di solito rispondiamo presto</span>
         </div>
-        <button class="wa-close" id="waClose" type="button" aria-label="Chiudi la chat WhatsApp">&times;</button>
+        <button class="wa-close" id="waClose" type="button" aria-label="Chiudi la conversazione WhatsApp">&times;</button>
       </div>
       <div class="wa-body">
-        <div class="wa-bubble">
-          Ciao! 👋 Hai un’idea da realizzare?<br>
-          Mandaci una foto: ti diciamo gratis se si può fare e quanto costerebbe.
-          <small>LayerBeam</small>
-        </div>
+        <div class="wa-bubble">Ciao! 👋 Hai un’idea da realizzare?<br>Raccontacela in due righe: ti diciamo gratis se si può fare.</div>
       </div>
       <div class="wa-actions">
-        <a class="wa-cta" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4c1.7 1 3.7 1.5 5.8 1.5 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm5.9 16.9c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.1-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.8-.1l2.4 1.1c.4.2.6.3.7.5 0 .1 0 .7-.2 1.1Z"/></svg> Inizia la chat</a>
-        <p class="wa-note">Si apre WhatsApp con un messaggio già pronto da inviare.</p>
+        <a class="wa-cta" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4c1.7 1 3.7 1.5 5.8 1.5 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm5.9 16.9c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.1-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.8-.1l2.4 1.1c.4.2.6.3.7.5 0 .1 0 .7-.2 1.1Z"/></svg>
+          Inizia la conversazione
+        </a>
       </div>
     </div>
-    <button class="wa-fab" id="waFab" type="button" aria-label="Apri la chat WhatsApp con LayerBeam" aria-expanded="false">
+    <button class="wa-fab" id="waFab" type="button" aria-label="Apri la conversazione WhatsApp con LayerBeam" aria-expanded="false">
       <span class="wa-badge" id="waBadge">1</span>
       <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4c1.7 1 3.7 1.5 5.8 1.5 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm5.9 16.9c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.1-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.8-.1l2.4 1.1c.4.2.6.3.7.5 0 .1 0 .7-.2 1.1Z"/></svg>
     </button>
   </div>
+
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Comparsa allo scorrimento
+    // Barra di avanzamento della lettura
+    const progress = document.getElementById('progress');
+    addEventListener('scroll', () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progress.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + '%';
+    }, { passive: true });
+
+    // Comparsa morbida delle sezioni: un piccolo rinforzo a ogni scorrimento
     const revealEls = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver(entries => {
@@ -379,17 +409,14 @@
       if (open) waBadge.classList.add('hidden');
     }
     waFab.addEventListener('click', () => setWa(!waPopup.classList.contains('open')));
-    waClose.addEventListener('click', () => { setWa(false); try { sessionStorage.setItem('waPopupClosed', '1'); } catch (e) {} });
+    waClose.addEventListener('click', () => { setWa(false); try { sessionStorage.setItem('waChiusa', '1'); } catch (e) {} });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') setWa(false); });
     document.addEventListener('click', e => {
       if (waPopup.classList.contains('open') && !e.target.closest('.wa-wrap')) setWa(false);
     });
-    // Apertura automatica delicata, una volta per sessione, dopo pochi secondi
     try {
-      if (!sessionStorage.getItem('waPopupClosed')) {
-        setTimeout(() => setWa(true), 2600);
-      }
-    } catch (e) { setTimeout(() => setWa(true), 2600); }
+      if (!sessionStorage.getItem('waChiusa')) setTimeout(() => setWa(true), 4200);
+    } catch (e) { setTimeout(() => setWa(true), 4200); }
   </script>
 </body>
 </html>
