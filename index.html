@@ -12,6 +12,7 @@
   <meta property="og:title" content="LayerBeam — La tua idea, resa reale">
   <meta property="og:description" content="Prototipi, pezzi introvabili e oggetti personalizzati in stampa 3D e incisione laser. Valutazione gratuita su WhatsApp.">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
   <meta property="og:url" content="https://layerbeam.github.io/">
   <meta property="og:image" content="https://layerbeam.github.io/apple-touch-icon.png">
   <style>
@@ -115,7 +116,7 @@
     .cta{box-shadow:0 30px 70px rgba(0,0,0,.28)}
     .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
     .reveal.visible{opacity:1;transform:none}
-    /* ===== WhatsApp popup ===== */
+    /* ===== Finestra WhatsApp ===== */
     .wa-wrap{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:14px;
       padding-bottom:env(safe-area-inset-bottom)}
     .wa-popup{width:min(330px,calc(100vw - 32px));background:#fff;color:#17212b;border-radius:20px;overflow:hidden;
@@ -201,7 +202,7 @@
   </style>
 </head>
 <body>
-  <!-- Logo mark: layered bars cut by a vertical beam -->
+  <!-- Marchio: barre a strati tagliate da un raggio verticale -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="layerbeam-mark" viewBox="0 0 120 120">
       <rect x="12" y="24" width="96" height="13" rx="3" fill="#fff"/>
@@ -214,7 +215,7 @@
 
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#" aria-label="LayerBeam — home"><img src="logo.svg" alt="LayerBeam" width="392" height="96"></a>
+      <a class="brand" href="#" aria-label="LayerBeam — pagina iniziale"><img src="logo.svg" alt="LayerBeam" width="392" height="96"></a>
       <nav class="links">
         <a href="#tecnologia">Cosa creiamo</a>
         <a href="#processo">Come funziona</a>
@@ -241,8 +242,8 @@
         </div>
       </div>
       <div class="hero-card">
-        <img class="hero-logo" src="logo.svg" alt="Logo LayerBeam" width="392" height="96">
-        <p>Precision in every layer</p>
+        <img class="hero-logo" src="logo.svg" alt="Marchio LayerBeam" width="392" height="96">
+        <p>Precisione in ogni strato</p>
       </div>
     </div>
 
@@ -324,7 +325,7 @@
     </div>
   </footer>
 
-  <!-- WhatsApp popup -->
+  <!-- Finestra WhatsApp -->
   <div class="wa-wrap">
     <div class="wa-popup" id="waPopup" role="dialog" aria-label="Chat WhatsApp LayerBeam" aria-hidden="true">
       <div class="wa-head">
@@ -355,7 +356,7 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Scroll reveal
+    // Comparsa allo scorrimento
     const revealEls = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver(entries => {
@@ -366,7 +367,7 @@
       revealEls.forEach(el => el.classList.add('visible'));
     }
 
-    // WhatsApp popup
+    // Finestra WhatsApp
     const waPopup = document.getElementById('waPopup');
     const waFab = document.getElementById('waFab');
     const waClose = document.getElementById('waClose');
@@ -383,7 +384,7 @@
     document.addEventListener('click', e => {
       if (waPopup.classList.contains('open') && !e.target.closest('.wa-wrap')) setWa(false);
     });
-    // Gentle auto-open once per session, after a short delay
+    // Apertura automatica delicata, una volta per sessione, dopo pochi secondi
     try {
       if (!sessionStorage.getItem('waPopupClosed')) {
         setTimeout(() => setWa(true), 2600);
