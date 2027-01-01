@@ -318,6 +318,30 @@
       .catalog-list .badge{display:none}
       .catalog-note{font-size:.86rem;margin-top:11px}
     }
+
+    /* ===== Correzioni da cliente critico ===== */
+    :root{--muted:#c6ccd4;--faint:#a3abb6}
+    .progress{display:none}
+    .wa-float{display:none!important}
+    .media::after,.hero-media::after{display:none}
+    .catalog{background:linear-gradient(165deg,rgba(244,241,234,.045),rgba(244,241,234,.014))}
+    .catalog-head b{font-family:inherit;font-style:normal;font-weight:750;letter-spacing:-.02em}
+    .catalog-list .cta{flex:0 0 auto;align-self:center;border:1px solid rgba(255,176,58,.4);border-radius:999px;
+      padding:7px 11px;font-size:.76rem;font-weight:800;color:var(--gold);white-space:nowrap;
+      transition:background .25s ease,color .25s ease}
+    .catalog-link:hover .cta{background:var(--orange);border-color:var(--orange);color:#fff}
+    .catalog-list p{font-size:.92rem}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;align-items:center}
+    footer nav{display:flex;gap:20px}
+    footer a:hover{color:var(--gold)}
+    @media(max-width:860px){
+      .nav{flex-wrap:wrap}
+      .links{display:flex!important;order:3;width:100%;justify-content:space-between;gap:10px;
+        padding:9px 4px 3px;border-top:1px solid var(--line);font-size:.87rem;font-weight:650}
+      .hero{padding-top:164px}
+      .catalog-list .cta{display:inline-block;padding:6px 9px;font-size:.72rem}
+      .catalog-link{gap:10px}
+    }
   </style>
 </head>
 <body>
@@ -342,16 +366,16 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
         <div class="label reveal">Stampa 3D · Incisione laser</div>
-        <h1 class="reveal d1">La tua idea,<br><em>forma perfetta.</em></h1>
-        <p class="lead reveal d2">Prototipi, ricambi introvabili e incisioni personalizzate, realizzati su misura a partire da una foto, uno schizzo o un file.</p>
+        <h1 class="reveal d1">Il pezzo che non trovi,<br><em>lo ricreiamo.</em></h1>
+        <p class="lead reveal d2">Ricambi auto fuori produzione, prototipi e incisioni su misura, a partire dal pezzo rotto, da una foto o da un file. Prezzo e tempi confermati prima di iniziare.</p>
         <div class="actions reveal d2">
           <a class="btn primary" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Inizia su WhatsApp <span class="arr">→</span></a>
           <a class="btn ghost" href="#servizi">Scopri i servizi</a>
         </div>
         <div class="meta reveal d2">
-          <span><i>✓</i> Preventivo chiaro</span>
+          <span><i>✓</i> Preventivo prima di iniziare</span>
           <span><i>✓</i> Nessun impegno</span>
-          <span><i>✓</i> Risposta personale</span>
+          <span><i>✓</i> Ricambi fuori produzione</span>
         </div>
         </div>
         <aside class="catalog reveal d1" id="catalogo" aria-label="Catalogo di ciò che stampiamo e incidiamo">
@@ -367,12 +391,12 @@
               </div>
               <span class="badge">Fuori produzione?</span>
             </a></li>
-            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20vorrei%20realizzare%20un%20prototipo.%20Vi%20mando%20una%20foto%20o%20uno%20schizzo%3A%20potete%20aiutarmi%3F" target="_blank" rel="noopener"><div><strong>Prototipi</strong><p>Idee da validare prima di investire.</p></div><span>→</span></a></li>
-            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20mi%20serve%20un%20componente%20tecnico%20su%20misura.%20Vi%20mando%20foto%20e%20misure%3A%20potete%20realizzarlo%3F" target="_blank" rel="noopener"><div><strong>Componenti tecnici</strong><p>Supporti, adattatori e pezzi funzionali.</p></div><span>→</span></a></li>
-            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20devo%20ricreare%20una%20parte%20mancante%20per%20un%20restauro.%20Vi%20mando%20una%20foto%3A%20si%20pu%C3%B2%20fare%3F" target="_blank" rel="noopener"><div><strong>Restauro e pezzi unici</strong><p>Parti mancanti, seconda vita agli oggetti.</p></div><span>→</span></a></li>
-            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20vorrei%20un%E2%80%99incisione%20personalizzata.%20Vi%20mando%20la%20mia%20idea%3A%20potete%20realizzarla%3F" target="_blank" rel="noopener"><div><strong>Incisioni personalizzate</strong><p>Nomi, date e marchi incisi a laser.</p></div><span>→</span></a></li>
+            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20vorrei%20realizzare%20un%20prototipo.%20Vi%20mando%20una%20foto%20o%20uno%20schizzo%3A%20potete%20aiutarmi%3F" target="_blank" rel="noopener"><div><strong>Prototipi</strong><p>Idee da validare prima di investire.</p></div><span class="cta">Chiedi →</span></a></li>
+            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20mi%20serve%20un%20componente%20tecnico%20su%20misura.%20Vi%20mando%20foto%20e%20misure%3A%20potete%20realizzarlo%3F" target="_blank" rel="noopener"><div><strong>Componenti tecnici</strong><p>Supporti, adattatori e pezzi funzionali.</p></div><span class="cta">Chiedi →</span></a></li>
+            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20devo%20ricreare%20una%20parte%20mancante%20per%20un%20restauro.%20Vi%20mando%20una%20foto%3A%20si%20pu%C3%B2%20fare%3F" target="_blank" rel="noopener"><div><strong>Restauro e pezzi unici</strong><p>Parti mancanti, seconda vita agli oggetti.</p></div><span class="cta">Chiedi →</span></a></li>
+            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20vorrei%20un%E2%80%99incisione%20personalizzata.%20Vi%20mando%20la%20mia%20idea%3A%20potete%20realizzarla%3F" target="_blank" rel="noopener"><div><strong>Incisioni personalizzate</strong><p>Nomi, date e marchi incisi a laser.</p></div><span class="cta">Chiedi →</span></a></li>
           </ul>
-          <p class="catalog-note">Tocca una voce per scriverci su WhatsApp. Non trovi il tuo pezzo? <b>Chiedici:</b> se si può fare, lo facciamo.</p>
+          <p class="catalog-note">Ogni voce apre WhatsApp con il messaggio già pronto. Non trovi il tuo pezzo? <b>Mandaci una foto:</b> ti diciamo con onestà se si può fare.</p>
         </aside>
       </div>
     </div>
@@ -389,10 +413,10 @@
             <img src="dettaglio-bambu.webp" alt="Bambu Lab A1 mini durante la stampa di un pezzo bianco" width="1280" height="800" loading="lazy">
           </figure>
           <div class="reveal d1">
-            <span class="tag">Stampa 3D</span>
-            <h3>Bambu Lab A1 mini</h3>
+            <span class="tag">Stampa 3D · Bambu Lab A1 mini</span>
+            <h3>Stampa 3D su misura</h3>
             <p>Il prototipo che valida la tua idea, il ricambio che non si trova più, l’oggetto che finora esisteva solo nella tua testa.</p>
-            <ul class="chips"><li>Prototipi</li><li>Ricambi</li><li>Pezzi unici</li></ul>
+            <ul class="chips"><li>Prototipi</li><li>Ricambi auto</li><li>Fino a 18 × 18 × 18 cm</li></ul>
           </div>
         </article>
 
@@ -402,9 +426,9 @@
           </figure>
           <div class="reveal d1">
             <span class="tag">Incisione laser</span>
-            <h3>Inciso a fuoco, per sempre</h3>
+            <h3>Inciso con precisione</h3>
             <p>Un nome, una data, un marchio: il segno sottile e preciso che trasforma un oggetto qualsiasi in <em>quell’</em>oggetto.</p>
-            <ul class="chips"><li>Personalizzazioni</li><li>Targhe</li><li>Regali</li></ul>
+            <ul class="chips"><li>Personalizzazioni</li><li>Targhe</li><li>Materiale verificato prima</li></ul>
           </div>
         </article>
       </div>
@@ -442,6 +466,9 @@
             <p>Dipende dal pezzo e dalla coda del momento. La data di consegna è scritta nell’offerta, e ci impegniamo a rispettarla.</p></details>
           <details class="reveal"><summary>E se il risultato non mi convince?</summary>
             <p>Dettagli e finitura si definiscono insieme prima della produzione, così il risultato finale è quello che ti aspetti.</p></details>
+          <details class="reveal"><summary>Come avvengono consegna e pagamento?</summary>
+            <p>Modalità di consegna, tempi e pagamento vengono definiti e confermati nell’offerta, prima dell’inizio della produzione. Nessuna spesa viene aggiunta dopo senza il tuo accordo.</p></details>
+
         </div>
       </div>
     </section>
@@ -462,6 +489,7 @@
     <div class="wrap foot">
       <img src="logo.svg" alt="Marchio LayerBeam" width="392" height="96">
       <span>© <span id="year"></span> LayerBeam · Stampa 3D e incisione laser</span>
+      <nav aria-label="Collegamenti finali"><a href="#catalogo">Catalogo</a><a href="#servizi">Servizi</a><a href="https://wa.me/393273911740" target="_blank" rel="noopener">WhatsApp</a></nav>
       <a href="#">Torna su ↑</a>
     </div>
   </footer>
