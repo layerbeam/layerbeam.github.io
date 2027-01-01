@@ -12,6 +12,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Manrope:wght@400..800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <meta name="theme-color" content="#0c0e11">
+  <script>
+    // La pagina parte sempre dall'inizio, anche con un collegamento contenente un'ancora.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    window.addEventListener('pageshow', () => window.scrollTo(0, 0));
+  </script>
+
   <meta property="og:title" content="LayerBeam — Il pezzo che non trovi, lo ricreiamo">
   <meta property="og:description" content="Stampa 3D e incisione laser su misura, con la cura del dettaglio.">
   <meta property="og:type" content="website">
@@ -430,6 +437,7 @@
       .mobile-bar div{display:none}
       .mobile-bar a{margin-left:0;width:100%;text-align:center}
     }
+    html,body{overflow-anchor:none}
   </style>
 </head>
 <body>
@@ -679,6 +687,18 @@
     ['catalogo','servizi','metodo','domande'].forEach(id => {
       const el = document.getElementById(id);
       if (el) sectionObserver.observe(el);
+    });
+
+    // Navigazione interna fluida senza lasciare ancore nell'indirizzo da condividere.
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', event => {
+        const id = link.getAttribute('href').slice(1);
+        const target = id ? document.getElementById(id) : null;
+        event.preventDefault();
+        if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
+        else window.scrollTo({top:0, behavior:'smooth'});
+        history.replaceState(null, '', location.pathname + location.search);
+      });
     });
 </script>
 </body>
