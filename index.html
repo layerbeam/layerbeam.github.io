@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="LayerBeam: stampa 3D e incisione laser su misura. Prototipi, componenti e personalizzazioni a partire da una foto, uno schizzo o un file.">
+  <meta name="description" content="LayerBeam: stampa 3D e incisione laser su misura. Prototipi, ricambi auto introvabili e personalizzazioni a partire da una foto, uno schizzo o un file.">
   <title>LayerBeam — Stampa 3D e incisione laser su misura</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -260,6 +260,31 @@
       .closing .wrap{padding:46px 20px;border-radius:26px}
       .faq details{padding:0 18px}
     }
+
+    /* ===== Catalogo in apertura ===== */
+    .catalog{border:1px solid rgba(255,176,58,.22);border-radius:24px;padding:28px;
+      background:linear-gradient(165deg,rgba(244,241,234,.07),rgba(244,241,234,.02));
+      backdrop-filter:blur(14px);box-shadow:0 34px 80px rgba(0,0,0,.5)}
+    .catalog-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:8px}
+    .catalog-head span{text-transform:uppercase;letter-spacing:.24em;font-size:.72rem;font-weight:800;color:var(--gold)}
+    .catalog-head b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.35rem}
+    .catalog-list{list-style:none;margin:0;padding:0}
+    .catalog-list li{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;
+      padding:17px 2px;border-top:1px solid var(--line)}
+    .catalog-list strong{display:block;font-size:1.04rem;letter-spacing:-.01em;margin-bottom:5px}
+    .catalog-list p{margin:0;color:var(--muted);line-height:1.55;font-size:.94rem}
+    .catalog-list li > span{color:var(--orange);font-weight:800;padding-top:2px}
+    .catalog-list li.hot{margin:10px -12px 2px;padding:19px 14px;border:1px solid rgba(255,90,31,.42);border-radius:18px;
+      background:linear-gradient(140deg,rgba(255,90,31,.16),rgba(255,176,58,.06))}
+    .catalog-list .badge{flex:0 0 auto;background:linear-gradient(94deg,var(--orange),#ff7a2f);color:#fff;
+      border-radius:999px;padding:7px 11px;font-size:.72rem;font-weight:800;letter-spacing:.04em;white-space:nowrap}
+    .catalog-note{margin:18px 2px 0;color:var(--faint);font-size:.93rem;line-height:1.55}
+    .catalog-note b{color:var(--ink)}
+    @media(max-width:860px){
+      .catalog{padding:22px}
+      .catalog-list li.hot{margin-left:-6px;margin-right:-6px}
+      .catalog-list .badge{display:none}
+    }
   </style>
 </head>
 <body>
@@ -269,6 +294,7 @@
     <div class="wrap nav">
       <a class="brand" href="#" aria-label="LayerBeam — pagina iniziale"><img src="logo.svg" alt="Marchio LayerBeam" width="392" height="96"></a>
       <nav class="links" aria-label="Sezioni del sito">
+        <a href="#catalogo">Catalogo</a>
         <a href="#servizi">Servizi</a>
         <a href="#metodo">Metodo</a>
         <a href="#domande">Domande</a>
@@ -284,7 +310,7 @@
         <div class="hero-copy">
         <div class="label reveal">Stampa 3D · Incisione laser</div>
         <h1 class="reveal d1">La tua idea,<br><em>forma perfetta.</em></h1>
-        <p class="lead reveal d2">Prototipi, componenti e incisioni personalizzate, realizzati su misura a partire da una foto, uno schizzo o un file.</p>
+        <p class="lead reveal d2">Prototipi, ricambi introvabili e incisioni personalizzate, realizzati su misura a partire da una foto, uno schizzo o un file.</p>
         <div class="actions reveal d2">
           <a class="btn primary" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20ho%20un%E2%80%99idea%20da%20realizzare.%20Vi%20mando%20una%20foto%3A%20potete%20dirmi%20se%20si%20pu%C3%B2%20fare%20e%20quanto%20costerebbe%3F" target="_blank" rel="noopener">Inizia su WhatsApp <span class="arr">→</span></a>
           <a class="btn ghost" href="#servizi">Scopri i servizi</a>
@@ -295,10 +321,26 @@
           <span><i>✓</i> Risposta personale</span>
         </div>
         </div>
-        <figure class="hero-media reveal d1">
-          <img src="dettaglio-bambu.webp" alt="Stampante 3D Bambu Lab A1 mini con un oggetto geometrico appena stampato" width="1280" height="800">
-          <figcaption><b>Stampa 3D</b><span>Precisione in ogni strato</span></figcaption>
-        </figure>
+        <aside class="catalog reveal d1" id="catalogo" aria-label="Catalogo di ciò che stampiamo e incidiamo">
+          <div class="catalog-head">
+            <span>Catalogo</span>
+            <b>Cosa stampiamo</b>
+          </div>
+          <ul class="catalog-list">
+            <li class="hot">
+              <div>
+                <strong>Ricambi auto introvabili</strong>
+                <p>Clip, supporti, manopole, griglie, coperture e staffe fuori produzione. Quando l’originale non si trova da nessuna parte — o ha un prezzo di mercato altissimo — lo ricreiamo su misura dal pezzo rotto o da una foto.</p>
+              </div>
+              <span class="badge">Fuori produzione?</span>
+            </li>
+            <li><div><strong>Prototipi</strong><p>Idee da validare prima di investire nella produzione.</p></div><span>→</span></li>
+            <li><div><strong>Componenti tecnici</strong><p>Supporti, adattatori e pezzi funzionali su misura.</p></div><span>→</span></li>
+            <li><div><strong>Restauro e pezzi unici</strong><p>Parti mancanti di oggetti che meritano una seconda vita.</p></div><span>→</span></li>
+            <li><div><strong>Incisioni personalizzate</strong><p>Nomi, date e marchi incisi a laser con precisione.</p></div><span>→</span></li>
+          </ul>
+          <p class="catalog-note">Non trovi il tuo pezzo in elenco? <b>Chiedici:</b> se si può stampare o incidere, lo facciamo.</p>
+        </aside>
       </div>
     </div>
 
@@ -362,6 +404,8 @@
         <div class="faq">
           <details class="reveal"><summary>Non ho un file 3D, posso ordinare lo stesso?</summary>
             <p>Certo: è il caso più comune. Tu porti l’idea, noi la trasformiamo in un modello pronto da stampare o incidere.</p></details>
+          <details class="reveal"><summary>Potete ricreare un ricambio auto che non si trova più?</summary>
+            <p>Spesso sì: clip, supporti, manopole, griglie e coperture fuori produzione si possono ricreare a partire dal pezzo originale, anche rotto, o da foto e misure. Quando il ricambio originale è introvabile o ha un prezzo di mercato altissimo, la stampa su misura è l’alternativa intelligente. Valutiamo ogni caso con onestà, escludendo i componenti critici per la sicurezza.</p></details>
           <details class="reveal"><summary>Come viene calcolato il prezzo?</summary>
             <p>Dimensioni, materiale e tempo di lavorazione. Lo conosci per intero prima di decidere: nessuna sorpresa a lavoro finito.</p></details>
           <details class="reveal"><summary>Quanto tempo serve?</summary>
