@@ -300,6 +300,24 @@
       .catalog-list li{padding:11px 2px}
     }
     .sec-head{grid-template-columns:1fr}
+
+    /* ===== Catalogo toccabile e ottimizzato per telefono ===== */
+    .catalog-link{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;width:100%}
+    .catalog-link:hover strong{color:var(--gold)}
+    @media(max-width:860px){
+      .hero-grid{gap:26px}
+      .catalog{padding:18px;border-radius:20px}
+      .catalog-head b{font-size:1.08rem}
+      .catalog-list li{padding:0}
+      .catalog-link{padding:12px 2px;gap:12px;min-height:52px}
+      .catalog-list li.hot{padding:0;margin-left:-4px;margin-right:-4px}
+      .catalog-list li.hot .catalog-link{padding:14px}
+      .catalog-list strong{font-size:.97rem}
+      .catalog-list p{font-size:.88rem;line-height:1.42}
+      .catalog-list li > span,.catalog-link > span{display:none}
+      .catalog-list .badge{display:none}
+      .catalog-note{font-size:.86rem;margin-top:11px}
+    }
   </style>
 </head>
 <body>
@@ -343,18 +361,18 @@
           </div>
           <ul class="catalog-list">
             <li class="hot">
-              <div>
+              <a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20cerco%20un%20ricambio%20auto%20introvabile.%20Vi%20mando%20una%20foto%20del%20pezzo%3A%20potete%20ricrearlo%3F" target="_blank" rel="noopener"><div>
                 <strong>Ricambi auto introvabili</strong>
                 <p>Clip, supporti, manopole, griglie e staffe fuori produzione, ricreati dal pezzo rotto o da una foto — quando l’originale è introvabile o costa una fortuna.</p>
               </div>
               <span class="badge">Fuori produzione?</span>
-            </li>
-            <li><div><strong>Prototipi</strong><p>Idee da validare prima di investire.</p></div><span>→</span></li>
-            <li><div><strong>Componenti tecnici</strong><p>Supporti, adattatori e pezzi funzionali.</p></div><span>→</span></li>
-            <li><div><strong>Restauro e pezzi unici</strong><p>Parti mancanti, seconda vita agli oggetti.</p></div><span>→</span></li>
-            <li><div><strong>Incisioni personalizzate</strong><p>Nomi, date e marchi incisi a laser.</p></div><span>→</span></li>
+            </a></li>
+            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20vorrei%20realizzare%20un%20prototipo.%20Vi%20mando%20una%20foto%20o%20uno%20schizzo%3A%20potete%20aiutarmi%3F" target="_blank" rel="noopener"><div><strong>Prototipi</strong><p>Idee da validare prima di investire.</p></div><span>→</span></a></li>
+            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20mi%20serve%20un%20componente%20tecnico%20su%20misura.%20Vi%20mando%20foto%20e%20misure%3A%20potete%20realizzarlo%3F" target="_blank" rel="noopener"><div><strong>Componenti tecnici</strong><p>Supporti, adattatori e pezzi funzionali.</p></div><span>→</span></a></li>
+            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20devo%20ricreare%20una%20parte%20mancante%20per%20un%20restauro.%20Vi%20mando%20una%20foto%3A%20si%20pu%C3%B2%20fare%3F" target="_blank" rel="noopener"><div><strong>Restauro e pezzi unici</strong><p>Parti mancanti, seconda vita agli oggetti.</p></div><span>→</span></a></li>
+            <li><a class="catalog-link" href="https://wa.me/393273911740?text=Ciao%20LayerBeam%2C%20vorrei%20un%E2%80%99incisione%20personalizzata.%20Vi%20mando%20la%20mia%20idea%3A%20potete%20realizzarla%3F" target="_blank" rel="noopener"><div><strong>Incisioni personalizzate</strong><p>Nomi, date e marchi incisi a laser.</p></div><span>→</span></a></li>
           </ul>
-          <p class="catalog-note">Non trovi il tuo pezzo in elenco? <b>Chiedici:</b> se si può stampare o incidere, lo facciamo.</p>
+          <p class="catalog-note">Tocca una voce per scriverci su WhatsApp. Non trovi il tuo pezzo? <b>Chiedici:</b> se si può fare, lo facciamo.</p>
         </aside>
       </div>
     </div>
